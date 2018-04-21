@@ -5,7 +5,7 @@ Pebble is hosted in the Maven Central Repository. Simply add the following depen
 <dependency>
 	<groupId>com.mitchellbosecke</groupId>
 	<artifactId>pebble</artifactId>
-	<version>${version}</version>
+	<version>2.4.0</version>
 </dependency>
 ```
 ## Set Up
