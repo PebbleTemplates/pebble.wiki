@@ -36,6 +36,8 @@
 - [lower](lower)
 - [numberformat](numberformat)
 - [raw](raw)
+- [replace](replace)
+- [reverse](reverse)
 - [rsort](rsort)
 - [slice](slice)
 - [sort](sort)
