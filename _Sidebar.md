@@ -1,3 +1,3 @@
 - [Home](Home)
-- [Documentation](documentation)
+- [Documentation and Guides](documentation)
 - [Contributing](contributing)
