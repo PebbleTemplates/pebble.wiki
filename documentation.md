@@ -47,7 +47,7 @@
 - [urlencode](urlencode)
 
 ## Functions
-- [block](block)
+- [block](blockFunction)
 - [i18n](i18n)
 - [max](max)
 - [min](min)
