@@ -85,7 +85,7 @@ empty string even if foo and/or bar are null:
 ```
 {{ foo.bar.baz }}
 ```
-The [default](../filter/default) filter might come in handy for the above situations.
+The [default](default) filter might come in handy for the above situations.
 
 ## Filters
 
@@ -108,8 +108,8 @@ Similar to other programming languages, functions are invoked via their name fol
 ```
 
 ## Control Structure
-Pebble provides several tags to control the flow of your template, two of the main ones being the [for](../tag/for) loop,
-and [if](../tag/if) statements.
+Pebble provides several tags to control the flow of your template, two of the main ones being the [for](for) loop,
+and [if](if) statements.
 ```
 {% for article in articles %}
     <h3>{{ article.title }}</h3>
@@ -129,7 +129,7 @@ and [if](../tag/if) statements.
 ```
 
 ## Including other Templates
-The [include](../tag/include) tag is used to include the rendered output of one template into another.
+The [include](include) tag is used to include the rendered output of one template into another.
 ```
 <div class="sidebar">
 	{% include "advertisement.html" %}
@@ -158,7 +158,7 @@ First let us look at an example of a parent template:
 </body>
 </html>
 ```
-In the above example, we have used the [block](../tag/block) tag to define several sections that child templates are
+In the above example, we have used the [block](block) tag to define several sections that child templates are
 allowed to override.
 
 A child template might look like this:
@@ -174,7 +174,7 @@ A child template might look like this:
 {% endblock %}
 ```
 
-The first line uses the [extends](../tag/extends) tag to declare the parent template. The extends tag should be the
+The first line uses the [extends](extends) tag to declare the parent template. The extends tag should be the
 first tag in the template and there can only be one.
 
 Evaluating the child template will produce the following output:
@@ -205,7 +205,7 @@ Dynamic inheritance is possible by using an expression with the `extends` tag:
 ```
 
 ## Macros
-Macros are lightweight and reusable template fragments. A macro is defined via the [macro](../tag/macro) tag:
+Macros are lightweight and reusable template fragments. A macro is defined via the [macro](macro) tag:
 ```
 {% macro input(type, name) %}
 	<input type="{{ type }}" name="{{ name }}" />
@@ -216,7 +216,7 @@ And the macro will be invoked just like a function:
 {{ input("text", "name", "Mitchell") }}
 ```
 Child templates will have access to macros defined in a parent template. To use macros located in a completely
-different template, you can use the [import](../tag/import) tag. A macro does not have access to the main context; the
+different template, you can use the [import](import) tag. A macro does not have access to the main context; the
 only variables it can access are it's local arguments.
 
 ## Named Arguments
@@ -256,7 +256,7 @@ The following is an example of how autoescaping will escape your context variabl
 
 {# will output: &lt;br&gt; #}
 ```
-If autoescaping is disabled you can still use the [escape](../filter/escape) filter to aid with manual escaping:
+If autoescaping is disabled you can still use the [escape](escape) filter to aid with manual escaping:
 ```
 {% set danger = "<br>" %}
 {{ danger | escape }}

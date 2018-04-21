@@ -15,4 +15,4 @@ If the `raw` filter is not the last operation performed then the expression will
 {{ danger | raw | upper }}
 {# output: &lt;DIV&gt; #}
 ```
-See the [escaping guide](../guide/escaping) for more details on how escaping works.
+See the [escaping guide](escaping) for more details on how escaping works.

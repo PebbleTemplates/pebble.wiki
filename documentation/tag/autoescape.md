@@ -14,4 +14,4 @@ escaping strategy for a portion of the template.
 	{{ danger }} {# will use the "js" escaping strategy #}
 {% endautoescape %}
 ```
-See the [escaping](../guide/escaping) guide for more details on how escaping works.
+See the [escaping](escaping) guide for more details on how escaping works.

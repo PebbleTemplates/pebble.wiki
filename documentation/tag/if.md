@@ -9,4 +9,4 @@ The `if` tag allows you to designate a chunk of content as conditional depending
 	There are many users.
 {% endif %}
 ```
-The expression used in the `if` statement often makes use of the [is](../operator/is) operator.
+The expression used in the `if` statement often makes use of the [is](is) operator.

@@ -17,7 +17,7 @@ content
 ```
 
 ## Performance Warning
-The `block` function will impair the use of the [flush](../tag/flush) tag used within the block being rendered.
+The `block` function will impair the use of the [flush](flush) tag used within the block being rendered.
 It is typically okay for a block to use the `flush` tag which will flush the already-rendered
 content to the user-provided `Writer` but the block function will internally use it's own `StringWriter` and
 therefore flushing inside the block will no longer do any good (nor will it do harm).

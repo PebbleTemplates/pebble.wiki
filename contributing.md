@@ -11,7 +11,7 @@ Contributors of all types are welcome but most importantly I am looking for help
 General improvements are welcome, otherwise you can help tackle some of the [known issues](https://github.com/mbosecke/pebble/issues).
 
 ## Getting Started
-- Use git to clone the repository from [github](https://github.com/mbosecke/pebble).
+- Use git to clone the repository from [github](https://github.com/PebbleTemplates/pebble.git).
 - Use maven to build and test: `mvn clean install`
 
 ## Understanding the Code
@@ -47,4 +47,4 @@ provided `Writer` object.
 
 ## Contributing Code
 Currently there aren't any formal guidelines. Just ensure that your changes include any
-necessary unit tests and send me a pull request on [github](https://github.com/mbosecke/pebble)!
+necessary unit tests and send me a pull request on [github](https://github.com/PebbleTemplates/pebble.git)!

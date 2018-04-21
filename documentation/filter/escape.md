@@ -5,7 +5,7 @@ vulnerabilities. This filter will typically only need to be used if you've turne
 {{ "<div>" | escape }}
 {# output: &lt;div&gt; #}
 ```
-Please read the [escaping guide](../guide/escaping) for more information about escaping.
+Please read the [escaping guide](escaping) for more information about escaping.
 
 ## Arguments
 - strategy

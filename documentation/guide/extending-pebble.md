@@ -20,7 +20,7 @@ The	`Filter` interface requires two methods to be implemented, `getArgumentNames
 The `apply` method is the actual filter implementation. The first argument of this method is the data to be
 filtered and the second argument is the map of arguments the user may have provided. Because Pebble is
 dynamically typed, you will have to downcast the arguments to the expected type. Here is an example of
-how the [upper](../filter/upper) filter might be implemented:
+how the [upper](upper) filter might be implemented:
 ```
 public UpperFilter implements Filter {
 
@@ -50,7 +50,7 @@ extension which will return a map of test names and their corresponding implemen
 implementation will implement the `Test` interface. The `Test` interface is exactly like the `Filter`
 interface except the apply method returns a boolean instead of an arbitrary object of any type.
 
-Here is an example of how the [even](../test/even) test might be implemented:
+Here is an example of how the [even](even) test might be implemented:
 ```
 public EvenTest implements Test {
 

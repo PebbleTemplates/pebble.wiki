@@ -13,4 +13,4 @@ This tag is only available if you provide an `ExecutorService` to the main `Pebb
 ```
 In the above example, the slow calculation will not block the `lowerContent` from being evaluated concurrently.
 
-See the [high performance guide](../guide/high-performance) for more tips on how to improve performance.
+See the [high performance guide](high-performance) for more tips on how to improve performance.

@@ -4,7 +4,7 @@
 [XSS vulnerabilites](http://en.wikipedia.org/wiki/Cross-site_scripting) are the most common types of security
 vulnerabilities in web applications and in order to avoid them you must escape potentially unsafe data before
 presenting it to the end user. Pebble provides autoescaping of all such data which is enabled by default.
-Autoescaping can be turned off, in which case Pebble provides an [escape](../filter/escape) filter for more
+Autoescaping can be turned off, in which case Pebble provides an [escape](escape) filter for more
 fine-grained manual escaping.
 
 ## Autoescaping
@@ -16,7 +16,7 @@ contained within print delimiters, i.e. `{{` and `}}`:
 
 {# will output: &lt;br&gt; #}
 ```
-The [raw](../filter/raw) filter can be used to prevent the autoescaper from escaping a particular expression. It is
+The [raw](raw) filter can be used to prevent the autoescaper from escaping a particular expression. It is
 important that the raw filter is the last operation performed in the expression.
 ```
 {% set danger = "<br>" %}
@@ -50,7 +50,7 @@ There are a few exceptions where expressions are **not** automatically escaped:
 ```
 
 ### Autoescape Tag
-The [autoescape](../tag/autoescape) tag can be used to temporarily disable/re-enable the autoescaper as well as
+The [autoescape](autoescape) tag can be used to temporarily disable/re-enable the autoescaper as well as
 change the escaping strategy for a portion of the template.
 ```
 {{ danger }} {# will be escaped by default #}
@@ -69,7 +69,7 @@ change the escaping strategy for a portion of the template.
 PebbleEngine engine = new PebbleEngine.Builder().autoEscaping(false).build();
 
 ## Manual Escaping
-If autoescaping is disabled you can still use the [escape](../filter/escape) filter to aid with manual escaping:
+If autoescaping is disabled you can still use the [escape](escape) filter to aid with manual escaping:
 ```
 {% set danger = "<br>" %}
 {{ danger | escape }}
@@ -91,7 +91,7 @@ Pebble provides the following escaping strategies:
 - js
 - url_param
 
-You can use the [autoescape](../tag/autoescape) tag to temporarily change the strategy used by the autoescaper otherwise you can
+You can use the [autoescape](autoescape) tag to temporarily change the strategy used by the autoescaper otherwise you can
 change the globally used default strategy:
 ```
 PebbleEngine engine = new PebbleEngine.Builder().defaultEscapingStrategy("js").build();
