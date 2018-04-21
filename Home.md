@@ -1,9 +1,3 @@
-# About
-Pebble is a java template template engine inspired by [Twig](http://twig.sensiolabs.org/).
-It separates itself from the crowd
-with it's inheritance feature and it's easy-to-read syntax. It ships with built-in autoescaping for
-security, and it includes integrated support for internationalization.
-
 ## Basic Usage
 For more information on installation and configuration, see [the installation guide](installation).
 For more information on basic usage, see [the basic usage guide](basic-usage).
