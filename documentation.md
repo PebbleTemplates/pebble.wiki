@@ -1,10 +1,10 @@
 ## Guides
-- [Installation and Configuration](documentation/guide/installation.md)
-- [Spring Integration](documentation/guide/spring-integration.md)
-- [Basic Usage](documentation/guide/basic-usage.md)
-- [Escaping](documentation/guide/escaping.md)
-- [Extending Pebble](documentation/guide/extending-pebble.md)
-- [High Performance Techniques](documentation/guide/high-performance.md)
+- [Installation and Configuration](documentation/guide/installation)
+- [Spring Integration](documentation/guide/spring-integration)
+- [Basic Usage](documentation/guide/basic-usage)
+- [Escaping](documentation/guide/escaping)
+- [Extending Pebble](documentation/guide/extending-pebble)
+- [High Performance Techniques](documentation/guide/high-performance)
 
 ### Tags
 - [autoescape](documentation/tag/autoescape)
