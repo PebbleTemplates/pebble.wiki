@@ -11,8 +11,10 @@ Contributors of all types are welcome but most importantly I am looking for help
 General improvements are welcome, otherwise you can help tackle some of the [known issues](https://github.com/mbosecke/pebble/issues).
 
 ## Getting Started
-- Use git to clone the repository from [github](https://github.com/PebbleTemplates/pebble.git).
+- Fork the [repository](https://github.com/PebbleTemplates/pebble.git)
+- Make the fix.
 - Use maven to build and test: `mvn clean install`
+- Submit a pull request
 
 ## Understanding the Code
 There are a few major components that play a vital role in the compilation process. The main
