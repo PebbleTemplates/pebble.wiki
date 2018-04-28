@@ -288,7 +288,7 @@ public class DefaultAttributeResolver implements AttributeResolver {
                                    Object[] argumentValues,
                                    boolean isStrictVariables,
                                    String filename,
-                                   int lineNumber);
+                                   int lineNumber) {
     if (instance instanceof CustomObject) {
       return "customValue"
     }
