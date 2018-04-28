@@ -289,10 +289,10 @@ public class DefaultAttributeResolver implements AttributeResolver {
                                    boolean isStrictVariables,
                                    String filename,
                                    int lineNumber);
-		if (instance instanceof CustomObject) {
-		  return "customValue"
-		}
-		return null;
-	}
+    if (instance instanceof CustomObject) {
+      return "customValue"
+    }
+    return null;
+  }
 }
 ```
