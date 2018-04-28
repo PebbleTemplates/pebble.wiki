@@ -277,7 +277,8 @@ To create a new attribute resolver, implement the `getAttributeResolver()` metho
 attribute resolvers to run. A attribute resolver implementation must implement the `AttributeResolver` interface.
 The	`AttributeResolver` interface requires one method to be implemented, `resolve()`.
 
-The custom attribute resolver will be executed before all default pebble attribute resolvers 
+The custom attribute resolver will be executed before all default pebble attribute resolvers. It replaces the
+`DynamicAttributeProvider` interface
 
 ```
 public class DefaultAttributeResolver implements AttributeResolver {
