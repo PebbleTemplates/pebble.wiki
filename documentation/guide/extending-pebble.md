@@ -283,7 +283,7 @@ The custom attribute resolver will be executed before the default pebble resolve
 public class DefaultAttributeResolver implements AttributeResolver {
 
   @Override
-	public ResolvedAttribute resolve(Object instance,
+  public ResolvedAttribute resolve(Object instance,
                                    Object attributeNameValue,
                                    Object[] argumentValues,
                                    boolean isStrictVariables,
