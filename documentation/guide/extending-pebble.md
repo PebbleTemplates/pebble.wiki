@@ -271,3 +271,28 @@ Here is a list of classes I suggest reading:
 - `ForTokenParser`
 - `IfNode`
 - `SetNode`
+
+## Attribute access (v3 only)
+To create a new attribute accessor, implement the `getAttributeResolver()` method of your extension which will return a list of
+attribute resolvers to run. A attribute resolver implementation must implement the `AttributeResolver` interface.
+The	`AttributeResolver` interface requires one method to be implemented, `resolve()`.
+
+The custom attribute resolver will be executed before the default pebble resolver 
+
+```
+public class DefaultAttributeResolver implements AttributeResolver {
+
+  @Override
+	public ResolvedAttribute resolve(Object instance,
+                                   Object attributeNameValue,
+                                   Object[] argumentValues,
+                                   boolean isStrictVariables,
+                                   String filename,
+                                   int lineNumber);
+		if (instance instanceof CustomObject) {
+		  return "customValue"
+		}
+		return null;
+	}
+}
+```
