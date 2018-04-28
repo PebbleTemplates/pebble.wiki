@@ -272,12 +272,12 @@ Here is a list of classes I suggest reading:
 - `IfNode`
 - `SetNode`
 
-## Attribute access (v3 only)
-To create a new attribute accessor, implement the `getAttributeResolver()` method of your extension which will return a list of
+## Attribute resolver (v3 only)
+To create a new attribute resolver, implement the `getAttributeResolver()` method of your extension which will return a list of
 attribute resolvers to run. A attribute resolver implementation must implement the `AttributeResolver` interface.
 The	`AttributeResolver` interface requires one method to be implemented, `resolve()`.
 
-The custom attribute resolver will be executed before the default pebble resolver 
+The custom attribute resolver will be executed before all default pebble attribute resolvers 
 
 ```
 public class DefaultAttributeResolver implements AttributeResolver {
