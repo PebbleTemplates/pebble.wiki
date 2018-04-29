@@ -80,12 +80,12 @@ The	`Function` interface is very similar to the `Filter` and `Test` interfaces.
 
 Here is an example of how a fictional `fibonacciString` function might be implemented:
 ```
-public FibonnaciStringFunction implements Function() {
+public FibonnaciStringFunction implements Function {
 
 	@Override
 	public List<String> getArgumentNames() {
 		List<String> names = new ArrayList<>();
-		names.put("length");
+		names.add("length");
 		return names;
 	}
 
