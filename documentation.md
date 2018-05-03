@@ -1,6 +1,7 @@
 ## Guides
 - [Installation and Configuration](installation)
 - [Spring Integration](spring-integration)
+- [Spring Boot Integration](spring-boot-integration)
 - [Basic Usage](basic-usage)
 - [Escaping](escaping)
 - [Extending Pebble](extending-pebble)
