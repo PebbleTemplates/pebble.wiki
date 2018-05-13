@@ -8,6 +8,11 @@ Pebble is hosted in the Maven Central Repository. Simply add the following depen
 	<version>2.5.1</version>
 </dependency>
 ```
+
+Also, snapshots of the master branch are deployed automatically with each successful commit. Instead of Maven Central, use the Sonatype snapshots repository at:
+```
+<url>https://oss.sonatype.org/content/repositories/snapshots</url>
+```
 ## Set Up
 If you are integrating Pebble with Spring MVC, read [this guide](spring-integration).
 
