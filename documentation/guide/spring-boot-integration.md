@@ -47,7 +47,7 @@ Pebble vs tested Boot versions (may work on older Boot releases).
 | 2.6.0+ | 2.0.1+ |
 
 ## Boot externalized configuration
-A number of properties can be defined in Spring Boot externalized configuration, eg. ``application.properties``, starting with the prefix ``pebble``. See the corresponding [PebbleProperties.java](https://github.com/PebbleTemplates/pebble-spring-boot-starter/blob/master/src/main/java/com/mitchellbosecke/pebble/boot/autoconfigure/PebbleProperties.java) for your starter version. Notable properties are:
+A number of properties can be defined in Spring Boot externalized configuration, eg. ``application.properties``, starting with the prefix ``pebble``. See the corresponding [PebbleProperties.java](https://github.com/PebbleTemplates/pebble-spring/blob/master/pebble-spring-boot-starter/src/main/java/com/mitchellbosecke/pebble/boot/autoconfigure/PebbleProperties.java) for your starter version. Notable properties are:
 
 * ``pebble.prefix``: defines the prefix that will be prepended to the mvc view name. Defaults to ``/templates/``
 * ``pebble.suffix``: defines the suffix that will be appended to the mvc view name. Defaults to ``.pebble``
