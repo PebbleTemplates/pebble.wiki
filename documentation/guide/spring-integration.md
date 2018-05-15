@@ -10,16 +10,16 @@ Pebble has integration for both versions 3.x and 4.x of the Spring Framework, pr
 
 First of all, make sure your project includes the `pebble-spring3` or `pebble-spring4` dependency.
 This will provide the necessary `ViewResolver` and `View` classes.
-```
+```XML
 <dependency>
-	<groupId>com.mitchellbosecke</groupId>
+	<groupId>io.pebbletemplates</groupId>
 	<artifactId>pebble-spring{version}</artifactId>
 	<version>${pebble.version}</version>
 </dependency>
 ```
 Secondly, make sure your templates are on the classpath (ex. `/WEB-INF/templates/`). Now you want to define a
 `PebbleEngine` bean and a `PebbleViewResolver` in your configuration.
-```
+```Java
 @Configuration
 @ComponentScan(basePackages = { "com.example.controller", "com.example.service" })
 @EnableWebMvc
@@ -59,7 +59,7 @@ public class MvcConfig extends WebMvcConfigurerAdapter {
 ```
 Now the methods in your `@Controller` annotated classes can simply return the name of the template as you
 normally would if using JSPs:
-```
+```Java
 @Controller
 @RequestMapping(value = "/profile")
 public class ProfileController {
