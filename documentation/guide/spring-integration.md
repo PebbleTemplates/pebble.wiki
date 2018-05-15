@@ -8,7 +8,7 @@ To build the project, simply run `mvn install` and then deploy the resulting war
 ## Setup
 Pebble has integration for both versions 3.x, 4.x and 5.x of the Spring Framework, provided by three separate libraries called pebble-spring3, pebble-spring4 and pebble-spring5.
 
-First of all, make sure your project includes the `pebble-spring3` or `pebble-spring4` dependency.
+First of all, make sure your project includes the `pebble-spring3`, `pebble-spring4` or `pebble-spring5` dependency.
 This will provide the necessary `ViewResolver` and `View` classes.
 ```XML
 <dependency>
