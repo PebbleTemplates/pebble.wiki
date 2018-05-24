@@ -1,7 +1,7 @@
 # `date`
 The `date` filter is used to format an existing `java.util.Date` object. The filter will construct a
 `java.text.SimpleDateFormat` using the provided pattern and then use this newly created
-`SimpleDateFormat` to format the provided `Date` object.
+`SimpleDateFormat` to format the provided `Date` or `java.lang.Number` object.
 
 ```
 {{ user.birthday | date("yyyy-MM-dd") }}
