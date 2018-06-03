@@ -13,6 +13,21 @@ Also, snapshots of the master branch are deployed automatically with each succes
 ```
 <url>https://oss.sonatype.org/content/repositories/snapshots</url>
 ```
+You can add the repository in your pom.xml
+
+```
+<repositories>
+  <repository>
+    <id>sonatype-public</id>
+    <name>Sonatype Public</name>
+    <url>https://oss.sonatype.org/content/groups/public</url>
+    <snapshots>
+      <enabled>true</enabled>
+    </snapshots>
+  </repository>
+</repositories>
+```
+
 ## Set Up
 If you are integrating Pebble with Spring MVC, read [this guide](spring-integration).
 
