@@ -5,7 +5,7 @@ Pebble is hosted in the Maven Central Repository. Simply add the following depen
 <dependency>
 	<groupId>io.pebbletemplates</groupId>
 	<artifactId>pebble</artifactId>
-	<version>2.6.1</version>
+	<version>2.6.2</version>
 </dependency>
 ```
 
