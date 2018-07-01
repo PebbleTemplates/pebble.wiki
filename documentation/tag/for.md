@@ -10,6 +10,9 @@ interface, as well as maps.
 While inside of the loop, Pebble provides a couple of special variables to help you out:
 - loop.index - a zero-based index that increments with every iteration.
 - loop.length - the size of the object we are iterating over.
+- loop.first - True if first iteration
+- loop.last - True if last iteration
+- loop.revindex - The number of iterations from the end of the loop
 
 ```
 {% for user in users %}
