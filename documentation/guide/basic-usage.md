@@ -370,3 +370,6 @@ In order from highest to lowest precedence:
 - `is`, `is not`
 - `and`
 - `or`
+
+### IDE's plugin
+If you want to add IDE's syntax highlighting, you can install this [plugin](https://plugins.jetbrains.com/idea/plugin/9407-pebble) for IntelliJ. Thank you to Bastien Jansen for his contribution.
