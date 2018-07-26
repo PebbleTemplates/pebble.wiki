@@ -21,3 +21,17 @@ If the macro resides in another template, use the [import](import) tag first.
 ```
 A macro does not have access to the same variables that the rest of the template has access to.
 A macro can only work with the variables provided as arguments.
+
+### Access to the global context
+You can pass the whole context as an argument by using the special '_context' variable if you need to access
+variables outside of the macro scope 
+```
+{% set foo = 'bar' %}
+
+{{ test(_context) }}
+{% macro test(_context) %}
+	{{ foo }}
+{% endmacro %}
+
+{# will output: bar #}
+```
