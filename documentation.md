@@ -2,6 +2,7 @@
 - [Installation and Configuration](installation)
 - [Spring Integration](spring-integration)
 - [Spring Boot Integration](spring-boot-integration)
+- [Pebble Spring Example](https://github.com/PebbleTemplates/pebble-example-spring)
 - [Basic Usage](basic-usage)
 - [Escaping](escaping)
 - [Extending Pebble](extending-pebble)
