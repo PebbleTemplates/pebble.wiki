@@ -74,9 +74,9 @@ All the settings are set during the construction of the `PebbleEngine` object.
 
 | Setting  | Description | Default |
 | --- | --- | --- |
-| `cacheActive` | Flag to activate/desactivate template caching |
-| `templateCache` | An implementation of a ConcurrentMap cache that the Pebble engine will use to cache compiled templates. Default implementation is ConcurrentMapTemplateCache and another implementation based on Caffeine is available (CaffeineTemplateCache)|
-| `tagCache` | An implementation of a ConcurrentMap cache that the Pebble engine will use for [cache tag](cache). Default implementation is ConcurrentMapTagCache and another implementation based on Caffeine is available (CaffeineTagCache)|
+| `cacheActive` | Flag to activate/desactivate template caching | true |
+| `templateCache` | An implementation of a ConcurrentMap cache that the Pebble engine will use to cache compiled templates. | Default implementation is `ConcurrentMapTemplateCache` and another implementation based on Caffeine is available (`CaffeineTemplateCache`) |
+| `tagCache` | An implementation of a ConcurrentMap cache that the Pebble engine will use for [cache tag](cache). | Default implementation is `ConcurrentMapTagCache` and another implementation based on Caffeine is available (`CaffeineTagCache`) |
 | `defaultLocale` | The default locale which will be passed to each compiled template. The templates then use this locale for functions such as i18n, etc. A template can also be given a unique locale during evaluation.  | `Locale.getDefault()` |
 | `executorService` | An `ExecutorService` that allows the usage of some advanced multithreading features, such as the `parallel` tag. | `null` |
 | `loader` | An implementation of the `Loader` interface which is used to find templates. | An implementation of the `DelegatingLoader` which uses a `ClasspathLoader` and a `FileLoader` behind the scenes. |
