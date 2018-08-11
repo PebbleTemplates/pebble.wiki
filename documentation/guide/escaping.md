@@ -85,10 +85,9 @@ to understand the significance of escaping context.
 
 Pebble provides the following escaping strategies:
 
-- css
 - html
-- html_attr
 - js
+- css
 - url_param
 
 You can use the [autoescape](autoescape) tag to temporarily change the strategy used by the autoescaper otherwise you can
