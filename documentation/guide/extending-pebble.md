@@ -17,32 +17,40 @@ names and their corresponding implementations. A filter implementation must impl
 The	`Filter` interface requires two methods to be implemented, `getArgumentNames()` and `apply()`. The
 `getArgumentNames()` method returns a list of Strings that define both the order and names of expected arguments.
 
-The `apply` method is the actual filter implementation. The first argument of this method is the data to be
-filtered and the second argument is the map of arguments the user may have provided. Because Pebble is
-dynamically typed, you will have to downcast the arguments to the expected type. Here is an example of
-how the [upper](upper) filter might be implemented:
+The `apply` method is the actual filter implementation. Here's the parameters definition.
+
+| Parameter name | Description |
+| --- | --- |
+| input | the data to be filtered |
+| args | the map of arguments the user may have provided |
+| self | An instance of `PebbleTemplate` which can be used to retrieve the template name for example |
+| context | An instance of `EvaluationContext` which can be used to retrieve the locale for example| 
+| lineNumber | Useful when throwing exception to provide line number | 
+ 
+Because Pebble is dynamically typed, you will have to downcast the arguments to the expected type.
+Here is an example of how the [upper](upper) filter might be implemented:
 ```
 public UpperFilter implements Filter {
 
-  	@Override
+	@Override
 	public List<String> getArgumentNames() {
 		return null;
 	}
 
 	@Override
-	public Object apply(Object input, Map<String, Object> args){
+	public Object apply(Object input, Map<String, Object> args, PebbleTemplate self, EvaluationContext context, int lineNumber){
 		if(input == null){
 			return null;
 		}
-		String str = (String) input;
-		return str.toUpperCase();
+		if (input instanceof String) {
+			return ((String) input).toUpperCase(context.getLocale());
+		} else {
+			return input.toString().toUpperCase(context.getLocale());
+		}
 	}
 
 }
 ```
-The `args` map will contain two default variables:
-- `_self`: An instance of `PebbleTemplate` which can be used to retrieve the template name for example.
-- `_context`: An instance of `EvaluationContext` which can be used to retrieve the locale for example.
 
 ## Tests
 Adding custom tests is very similar to custom filters. Implement the `getTests()` method within your
@@ -60,9 +68,16 @@ public EvenTest implements Test {
 	}
 
 	@Override
-	public boolean apply(Object input, Map<String,Object> args){
-		Integer in = (Integer) input;
-		return (in % 2 == 0);
+	public boolean apply(Object input, Map<String, Object> args, PebbleTemplate self, EvaluationContext context, int lineNumber){
+		if (input == null) {
+			throw new PebbleException(null, "Can not pass null value to \"even\" test.", lineNumber, self.getName());
+		}
+    
+		if (input instanceof Integer) {
+			return ((Integer) input) % 2 == 0;
+		} else {
+			return ((Long) input) % 2 == 0;
+		}
 	}
 
 }
@@ -90,7 +105,7 @@ public FibonnaciStringFunction implements Function {
 	}
 
 	@Override
-	public Object execute(Map<String,Object> args) {
+	public Object execute(Map<String, Object> args, PebbleTemplate self, EvaluationContext context, int lineNumber) {
 		Integer length = (Integer)args.get("length");
 		Integer prev1 = 0;
 		Integer prev2 = 1;
@@ -110,9 +125,6 @@ public FibonnaciStringFunction implements Function {
 	}
 }
 ```
-The `args` map will contain two default variables:
-- `_self`: An instance of `PebbleTemplate` which can be used to retrieve the template name for example.
-- `_context`: An instance of `EvaluationContext` which can be used to retrieve the locale for example.
 
 ## Positional and Named Arguments
 For filters, tests, and functions it is required that you implement the `getArgumentNames` method even if it
