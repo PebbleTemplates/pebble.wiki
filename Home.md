@@ -7,7 +7,7 @@ First, add the following dependency to your pom.xml:
 <dependency>
 	<groupId>io.pebbletemplates</groupId>
 	<artifactId>pebble</artifactId>
-	<version>3.0.2</version>
+	<version>3.0.3</version>
 </dependency>
 ```
 
